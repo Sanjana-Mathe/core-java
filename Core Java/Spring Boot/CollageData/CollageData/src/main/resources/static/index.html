@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>College Student Data</h1>
+
+<table id="studentTable">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>City</th>
+        <th>CGPA</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Year</th>
+    </tr>
+    </thead>
+
+    <tbody></tbody>
+
+</table>
+
+<script>
+
+    fetch("http://localhost:8080/students/all")
+    .then(response => response.json())
+    .then(data => {
+
+    let table = document.querySelector("#studentTable tbody");
+
+    data.forEach(student => {
+
+    let row = `
+    <tr>
+    <td>${student.id}</td>
+    <td>${student.studentName}</td>
+    <td>${student.course}</td>
+    <td>${student.city}</td>
+    <td>${student.cgpa}</td>
+    <td>${student.email}</td>
+    <td>${student.phone}</td>
+    <td>${student.graduationYear}</td>
+    </tr>
+    `;
+
+    table.innerHTML += row;
+
+    });
+
+    });
+
+</script>
+
+</body>
+</html>

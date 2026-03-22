@@ -1,0 +1,68 @@
+🔸 Assignment 1: Student Marks using HashMap
+
+Topic: Key–Value storage
+
+Scenario
+
+	A teacher wants to store roll number and marks of students.
+
+Tasks
+
+	Create a HashMap<Integer, Integer>
+	
+	Add at least 5 students (rollNo → marks)
+
+	Display all entries
+
+	Find marks of a given roll number
+
+	Update marks of a student
+
+	Remove a student
+
+	Display total number of students
+
+
+
+
+
+🔸 Assignment 2: Product List using LinkedHashMap
+
+Topic: Insertion order
+
+Scenario
+
+	A shop wants to maintain products in the order they were added.(Electronics shop)
+
+Tasks
+
+	Create LinkedHashMap<Integer, String>
+
+	Add product id and product name
+
+	Display products
+
+	Search product by id
+
+
+
+
+🔸 Assignment 3: Employee Salary using TreeMap
+
+Topic: Sorted keys
+
+Scenario
+
+		A company wants employees sorted by employee ID.
+
+Tasks
+
+	Create TreeMap<Integer, Double>
+
+	Add employee id and salary
+
+	Display employees in sorted order
+
+	Find highest salary
+
+	Increase all salaries by 10%

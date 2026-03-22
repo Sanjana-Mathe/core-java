@@ -1,0 +1,88 @@
+🔹 Assignment 1: HashSet
+Topic: Uniqueness & Fast Access
+Scenario
+
+		A college wants to store unique roll numbers of students attending a workshop.
+
+Tasks
+
+Create a HashSet<Integer> and add roll numbers (with duplicates).
+
+Display all roll numbers.
+
+Check if a specific roll number exists.
+
+Remove a roll number.
+
+Find the total number of students.
+
+Clear the set.
+
+
+
+
+🔹 Assignment 2: LinkedHashSet
+Topic: Insertion Order Preservation
+Scenario
+
+		An online course platform wants to store student email IDs in the order of registration.
+
+Tasks
+
+Create a LinkedHashSet<String> and add emails.
+
+Print emails in insertion order.
+
+Add a duplicate email and observe output.
+
+Remove an email.
+
+Convert the set to a List.
+
+
+
+
+🔹 Assignment 3: TreeSet
+Topic: Sorting & Navigation
+Scenario
+
+				A school wants to maintain a sorted list of student marks.
+
+Tasks
+
+Create a TreeSet<Integer> and add marks.
+
+Display marks in ascending order.
+
+Display marks in descending order.
+
+Find highest and lowest marks.
+
+Get marks greater than 70.
+
+Remove the lowest mark.
+
+
+
+
+
+🔹 Assignment 4: EnumSet
+Topic: Fixed Constants & Performance
+Scenario
+
+				An attendance system tracks student attendance status.
+
+Enum
+enum Attendance {
+    PRESENT, ABSENT, LEAVE
+}
+
+Tasks
+
+Create an EnumSet containing PRESENT and ABSENT.
+
+Add LEAVE to the set.
+
+Check if ABSENT is present.
+
+Remove LEAVE.
